@@ -1,0 +1,875 @@
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  cold_boot_3_filtered.txt
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[21:41:02] ←  CB: 129.8°C  SB: 117.0°C  WL: 112 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.2°C  WL: 111 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.0°C  WL: 111 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 129.8°C  SB: 117.2°C  WL: 112 (FULL)
+[21:41:02] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.0°C  WL: 111 (FULL)
+[21:41:02] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.2°C  WL: 112 (FULL)
+[21:41:02] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 129.8°C  SB: 117.2°C  WL: 112 (FULL)
+[21:41:02] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 129.8°C  SB: 117.4°C  WL: 111 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 129.8°C  SB: 117.4°C  WL: 111 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.2°C  WL: 112 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:02] ←  CB: 130.0°C  SB: 117.4°C  WL: 111 (FULL)
+[21:41:02] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.4°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 129.8°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 112 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.7°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.9°C  WL: 112 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 130.0°C  SB: 117.9°C  WL: 111 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:03] ←  CB: 129.8°C  SB: 117.9°C  WL: 112 (FULL)
+[21:41:03] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 117.9°C  WL: 111 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 129.8°C  SB: 117.9°C  WL: 111 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 111 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 111 (FULL)
+[21:41:04] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 130.0°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 129.8°C  SB: 118.1°C  WL: 112 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:04] ←  CB: 129.8°C  SB: 118.3°C  WL: 112 (FULL)
+[21:41:04] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.3°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.3°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 129.8°C  SB: 118.3°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 129.8°C  SB: 118.5°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 111 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 112 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.0°C  SB: 118.5°C  WL: 112 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:05] ←  CB: 130.3°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:05] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 129.8°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.9°C  WL: 111 (FULL)
+[21:41:06] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 129.8°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:06] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.7°C  WL: 112 (FULL)
+[21:41:06] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:06] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.9°C  WL: 111 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 129.8°C  SB: 118.9°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:06] ←  CB: 130.0°C  SB: 118.9°C  WL: 112 (FULL)
+[21:41:06] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 118.9°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.2°C  WL: 111 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 129.8°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 129.8°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.2°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.4°C  WL: 111 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.4°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.4°C  WL: 111 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 129.8°C  SB: 119.4°C  WL: 112 (FULL)
+[21:41:07] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:07] ←  CB: 130.0°C  SB: 119.6°C  WL: 111 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.6°C  WL: 112 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.4°C  WL: 112 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 129.8°C  SB: 119.6°C  WL: 111 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.6°C  WL: 112 (FULL)
+[21:41:08] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.6°C  WL: 112 (FULL)
+[21:41:08] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.6°C  WL: 112 (FULL)
+[21:41:08] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.6°C  WL: 112 (FULL)
+[21:41:08] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 129.8°C  SB: 119.8°C  WL: 111 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.8°C  WL: 112 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.8°C  WL: 112 (FULL)
+[21:41:08] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:08] ←  CB: 130.0°C  SB: 119.8°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.0°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 119.8°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.0°C  WL: 111 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.0°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 129.8°C  SB: 120.0°C  WL: 111 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.0°C  WL: 111 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 129.8°C  SB: 120.2°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.0°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.2°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 129.8°C  SB: 120.2°C  WL: 111 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:09] ←  CB: 130.0°C  SB: 120.2°C  WL: 112 (FULL)
+[21:41:09] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.2°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.2°C  WL: 111 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 129.8°C  SB: 120.5°C  WL: 111 (FULL)
+[21:41:10] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.2°C  WL: 112 (FULL)
+[21:41:10] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.7°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.3°C  SB: 120.5°C  WL: 112 (FULL)
+[21:41:10] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:10] ←  CB: 130.0°C  SB: 120.7°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.7°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.7°C  WL: 111 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.7°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 129.8°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.7°C  WL: 111 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 129.8°C  SB: 120.9°C  WL: 111 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 129.8°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 130.0°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:11] ←  CB: 129.8°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:11] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 129.8°C  SB: 120.9°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.1°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.1°C  WL: 111 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 129.8°C  SB: 121.1°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.1°C  WL: 112 (FULL)
+[21:41:12] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:12] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 129.8°C  SB: 121.1°C  WL: 112 (FULL)
+[21:41:12] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:12] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 130.0°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 129.8°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:12] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:12] ←  CB: 129.8°C  SB: 121.4°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.6°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.6°C  WL: 111 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.6°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 130.0°C  SB: 121.6°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.6°C  WL: 111 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 130.0°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 130.0°C  SB: 121.6°C  WL: 111 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 130.0°C  SB: 121.6°C  WL: 111 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 130.0°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:13] ←  CB: 129.8°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:13] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 129.8°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 129.8°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 129.8°C  SB: 121.8°C  WL: 112 (FULL)
+[21:41:14] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:14] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:14] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 129.8°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 130.0°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:14] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:14] ←  CB: 129.8°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.0°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 129.8°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 129.8°C  SB: 122.3°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 129.8°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:15] ←  CB: 130.0°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:15] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 113 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 111 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 130.0°C  SB: 122.7°C  WL: 112 (FULL)
+[21:41:16] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:16] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.7°C  WL: 112 (FULL)
+[21:41:16] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.5°C  WL: 112 (FULL)
+[21:41:16] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 130.0°C  SB: 122.7°C  WL: 112 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 130.0°C  SB: 122.9°C  WL: 112 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 130.0°C  SB: 122.9°C  WL: 112 (FULL)
+[21:41:16] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:16] ←  CB: 129.8°C  SB: 122.9°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 122.7°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 122.9°C  WL: 113 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 130.0°C  SB: 122.9°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 123.2°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 122.9°C  WL: 113 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 122.9°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 123.2°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 123.2°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:17] ←  CB: 129.8°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:17] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.2°C  WL: 112 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.4°C  WL: 113 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 129.8°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:18] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 129.8°C  SB: 123.4°C  WL: 113 (FULL)
+[21:41:18] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.4°C  WL: 112 (FULL)
+[21:41:18] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 129.8°C  SB: 123.6°C  WL: 112 (FULL)
+[21:41:18] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 129.8°C  SB: 123.6°C  WL: 112 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.6°C  WL: 113 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 129.8°C  SB: 123.6°C  WL: 112 (FULL)
+[21:41:18] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:18] ←  CB: 130.0°C  SB: 123.6°C  WL: 113 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.6°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.6°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 130.0°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 130.0°C  SB: 123.6°C  WL: 113 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 130.0°C  SB: 124.1°C  WL: 113 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:19] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:19] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 123.8°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 130.0°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.3°C  WL: 113 (FULL)
+[21:41:20] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.3°C  WL: 112 (FULL)
+[21:41:20] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 129.8°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 130.0°C  SB: 124.1°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 130.0°C  SB: 124.3°C  WL: 112 (FULL)
+[21:41:20] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:20] ←  CB: 130.0°C  SB: 124.3°C  WL: 113 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.3°C  WL: 113 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 130.0°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.3°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.5°C  SB: 124.3°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.8°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:21] ←  CB: 129.8°C  SB: 124.5°C  WL: 112 (FULL)
+[21:41:21] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 124.8°C  WL: 112 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 130.0°C  SB: 124.8°C  WL: 112 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 130.0°C  SB: 124.8°C  WL: 113 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 124.8°C  WL: 112 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 125.0°C  WL: 112 (FULL)
+[21:41:22] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 130.0°C  SB: 124.8°C  WL: 113 (FULL)
+[21:41:22] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.5°C  SB: 125.0°C  WL: 113 (FULL)
+[21:41:22] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 125.0°C  WL: 113 (FULL)
+[21:41:22] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 124.8°C  WL: 113 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 130.0°C  SB: 125.0°C  WL: 112 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:22] ←  CB: 129.8°C  SB: 125.2°C  WL: 113 (FULL)
+[21:41:22] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.0°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 130.0°C  SB: 125.2°C  WL: 113 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.0°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.2°C  WL: 113 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.2°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.2°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 130.0°C  SB: 125.5°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.2°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.5°C  WL: 113 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.2°C  WL: 113 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.5°C  WL: 113 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:23] ←  CB: 129.8°C  SB: 125.5°C  WL: 112 (FULL)
+[21:41:23] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.5°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 130.0°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.5°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.5°C  WL: 112 (FULL)
+[21:41:24] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 130.0°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:24] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:24] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 130.0°C  SB: 125.9°C  WL: 113 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.7°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.7°C  WL: 113 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 113 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 113 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 112 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 125.9°C  WL: 113 (FULL)
+[21:41:25] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:25] ←  CB: 129.8°C  SB: 126.2°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.2°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.2°C  WL: 112 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.2°C  WL: 112 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 112 (FULL)
+[21:41:26] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.2°C  WL: 112 (FULL)
+[21:41:26] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 112 (FULL)
+[21:41:26] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.4°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:26] ←  CB: 129.8°C  SB: 126.6°C  WL: 113 (FULL)
+[21:41:26] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.4°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.2°C  WL: 112 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.5°C  SB: 126.6°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.5°C  SB: 126.6°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.9°C  WL: 112 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.5°C  SB: 126.6°C  WL: 112 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.5°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.6°C  WL: 112 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.6°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:27] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:27] ←  CB: 129.8°C  SB: 126.9°C  WL: 112 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.5°C  SB: 126.9°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 126.9°C  WL: 112 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.5°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 127.1°C  WL: 112 (FULL)
+[21:41:28] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 127.1°C  WL: 112 (FULL)
+[21:41:28] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 127.1°C  WL: 113 (FULL)
+[21:41:28] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.5°C  SB: 127.1°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 127.1°C  WL: 113 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:28] ←  CB: 129.8°C  SB: 127.4°C  WL: 112 (FULL)
+[21:41:28] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.1°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.1°C  WL: 112 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 112 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.5°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.8°C  SB: 127.4°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.5°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 130.0°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:29] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:29] ←  CB: 129.5°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.6°C  WL: 112 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.8°C  WL: 112 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.5°C  SB: 127.6°C  WL: 113 (FULL)
+[21:41:30] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.8°C  WL: 113 (FULL)
+[21:41:30] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.5°C  SB: 127.8°C  WL: 113 (FULL)
+[21:41:30] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.8°C  WL: 113 (FULL)
+[21:41:30] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.5°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.8°C  SB: 127.8°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:30] ←  CB: 129.5°C  SB: 127.8°C  WL: 113 (FULL)
+[21:41:30] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 127.8°C  WL: 112 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.5°C  SB: 128.1°C  WL: 112 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.1°C  WL: 112 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.5°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.5°C  SB: 128.3°C  WL: 112 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.5°C  SB: 128.1°C  WL: 113 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.5°C  SB: 128.3°C  WL: 112 (FULL)
+[21:41:31] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:31] ←  CB: 129.8°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.8°C  SB: 128.6°C  WL: 113 (FULL)
+[21:41:32] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.8°C  SB: 128.3°C  WL: 112 (FULL)
+[21:41:32] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.6°C  WL: 113 (FULL)
+[21:41:32] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.8°C  SB: 128.6°C  WL: 112 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.8°C  SB: 128.3°C  WL: 113 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.8°C  SB: 128.6°C  WL: 114 (FULL)
+[21:41:32] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:32] ←  CB: 129.5°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.5°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.5°C  SB: 128.8°C  WL: 112 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.5°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.5°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 128.8°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:33] ←  CB: 129.8°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:33] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.5°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.5°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 130.0°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.3°C  WL: 114 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.5°C  SB: 129.1°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.5°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:34] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:34] ←  CB: 129.5°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.3°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.5°C  SB: 129.5°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.5°C  SB: 129.5°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.5°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.5°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:35] ←  CB: 129.8°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:35] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.5°C  WL: 113 (FULL)
+[21:41:36] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.8°C  SB: 129.8°C  WL: 112 (FULL)
+[21:41:36] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.8°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 129.8°C  WL: 113 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.8°C  SB: 130.0°C  WL: 114 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.8°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:36] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:36] ←  CB: 129.5°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:37] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:37] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.0°C  WL: 114 (FULL)
+[21:41:37] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.0°C  WL: 114 (FULL)
+[21:41:37] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.0°C  WL: 114 (FULL)
+[21:41:37] →  CB:ON  SB:--  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.5°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.5°C  SB: 130.0°C  WL: 113 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.8°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:37] ←  CB: 129.5°C  SB: 130.5°C  WL: 114 (FULL)
+[21:41:37] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.5°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.5°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.3°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.5°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.5°C  SB: 130.5°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.5°C  SB: 130.5°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.5°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.5°C  WL: 113 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.8°C  WL: 114 (FULL)
+[21:41:38] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:38] ←  CB: 129.8°C  SB: 130.8°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.8°C  SB: 130.8°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 114 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 131.0°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 114 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 131.0°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 131.0°C  WL: 113 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 114 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.5°C  SB: 130.8°C  WL: 114 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:39] ←  CB: 129.8°C  SB: 131.0°C  WL: 114 (FULL)
+[21:41:39] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:40] ←  CB: 129.8°C  SB: 131.0°C  WL: 113 (FULL)
+[21:41:40] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:40] ←  CB: 129.8°C  SB: 131.3°C  WL: 114 (FULL)
+[21:41:40] →  CB:--  SB:ON  P:--  Sol C:-- W:-- I:--   [LED:TMB]
+[21:41:40] ←  CB: 129.8°C  SB: 131.0°C  WL: 114 (FULL)
